@@ -1,0 +1,6 @@
+{
+  "name": "铝皮罐头大战",
+  "description": "硬科幻模块化太空舰艇拼接与电子斗蛐蛐模拟器。像拼积木一样设计装甲、武器、散热板与推进系统，基于真实的 Δv 与热信号机制展开 AI 自动、指令或手动太空战斗。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
